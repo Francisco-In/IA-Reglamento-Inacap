@@ -1,0 +1,12 @@
+{
+  "reglamento": "Reglamento Inacap 2027",
+  "vigencia": "2027",
+  "version": "v20261217-211943",
+  "pdf": "reglamento.pdf",
+  "pdf_sha256": "cb6e12fa9c8864eb0d5e8264fc164d95ac651c184d015b8027910e0d36e64b6c",
+  "fragmentos": 188,
+  "articulos": 97,
+  "embed_model": "bge-m3",
+  "chunk_size": 800,
+  "fecha": "2026-12-17T21:19:43"
+}
