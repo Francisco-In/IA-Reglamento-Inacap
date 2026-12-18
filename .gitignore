@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/chroma/
+data/*.db
+eval/resultados_*.csv
+eval/sugerencias_set.csv
+.streamlit/secrets.toml

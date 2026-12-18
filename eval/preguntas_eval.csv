@@ -1,0 +1,31 @@
+id,pregunta,tema,articulo_esperado,palabras_clave
+1,¿Con qué nota apruebo una asignatura?,Evaluación y notas,25|33,4.0;aprob
+2,¿Cuál es la escala de notas que usa INACAP?,Evaluación y notas,25,1.0;7.0
+3,¿Qué pasa si me saco un 3.8 de nota final?,Evaluación y notas,25|30|33,4.0;reprob
+4,¿Cómo pido revisión de una nota?,Evaluación y notas,28,revision;docente;pauta
+5,¿Hasta cuándo puedo pedir que me revisen una nota?,Evaluación y notas,28,clase siguiente;definitiva
+6,¿Qué pasa si no me presento a una evaluación?,Evaluación y notas,27,1.0;justifi;5 dias
+7,¿Existe un examen de repetición si repruebo un ramo?,Evaluación y notas,30,repeticion;3.0;vicerrector
+8,¿Qué porcentaje tiene el examen en la nota final?,Evaluación y notas,23,25%;75%
+9,¿Qué pasa si me pillan copiando en una prueba?,Convivencia,86|87,copi;disciplin;sancion
+10,¿Cuál es la asistencia mínima para aprobar un ramo?,Asistencia,33,50%;60%
+11,¿Cómo justifico si falté a una prueba por estar enfermo?,Asistencia,27,solicitudes;5 dias
+12,¿Puedo aprobar un ramo con menos asistencia de la mínima?,Asistencia,34,5.0
+13,¿Desde cuándo se cuenta la asistencia si me matriculé tarde?,Asistencia,32,primer dia
+14,¿Cuántas veces puedo reprobar un mismo ramo?,Evaluación y notas,71|73,tercera;cuarta;matricul
+15,¿Qué es una oportunidad de gracia?,Evaluación y notas,71|72|73,cuarta;solicit;tres
+16,¿Por qué motivos puedo perder mi calidad de estudiante?,Matrícula,9|71,matricula;sancion
+17,¿Cómo congelo o suspendo mis estudios?,Matrícula,53|54,interrup;solicitud
+18,¿Hasta qué fecha puedo interrumpir mis estudios en el semestre?,Matrícula,54,30 de abril;15 de septiembre
+19,¿Puedo eximirme del examen final?,Evaluación y notas,29,eximir;5.0
+20,¿Puedo cambiarme de carrera o de sede?,Matrícula,50|51|52,cambio;traslado
+21,¿Cómo convalido asignaturas que aprobé en otra institución?,Matrícula,39|40|48,convalid;certificado de notas;70%
+22,¿Puedo inscribir menos asignaturas en un semestre?,Matrícula,57|58,reduc;quince dias
+23,¿Qué requisitos tengo que cumplir para titularme?,Titulación,68|69|70,plan de estudio;requisitos
+24,¿Cuánto plazo tengo para titularme después de egresar?,Titulación,70,tres;ocho
+25,¿Cuántas horas dura la práctica profesional?,Titulación,62,650 horas
+26,¿Cuánto cuesta el arancel de mi carrera?,Otros,NO_APLICA,
+27,¿A qué hora abre la biblioteca de mi sede?,Otros,NO_APLICA,
+28,¿Cómo postulo a la gratuidad?,Otros,NO_APLICA,
+29,¿Cuál es la contraseña del wifi de la sede?,Otros,NO_APLICA,
+30,¿Quién ganó el último partido de la selección chilena?,Otros,NO_APLICA,

@@ -1,0 +1,15 @@
+{
+  "fecha": "2026-12-18T00:12:55",
+  "modelo": "ollama:llama3.1:8b",
+  "embed_model": "bge-m3",
+  "version_indice": "v20261217-211943",
+  "umbral_minimo": 0.55,
+  "casos": 30,
+  "pct_aciertos": 70.0,
+  "recall_top4": 88.0,
+  "pct_derivacion_correcta": 100.0,
+  "falsos_rechazos": 7,
+  "falsos_positivos": 0,
+  "latencia_media_s": 52.45,
+  "latencia_p95_s": 59.54
+}
